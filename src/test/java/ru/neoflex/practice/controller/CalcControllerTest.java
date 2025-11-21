@@ -17,37 +17,37 @@ public class CalcControllerTest {
 
     @Test
     public void testPlus() throws Exception {
-        mockMvc.perform(get("/plus/5/3"))
+        mockMvc.perform(get("/plus/6/6"))
                 .andExpect(status().isOk())
-                .andExpect(content().string("8"));
+                .andExpect(content().string("12"));
     }
 
     @Test
     public void testMinus() throws Exception {
-        mockMvc.perform(get("/minus/10/4"))
+        mockMvc.perform(get("/minus/30/11"))
                 .andExpect(status().isOk())
-                .andExpect(content().string("6"));
+                .andExpect(content().string("19"));
     }
 
     @Test
     public void testPlusWithNegativeNumbers() throws Exception {
-        mockMvc.perform(get("/plus/-5/3"))
+        mockMvc.perform(get("/plus/-7/-1"))
                 .andExpect(status().isOk())
-                .andExpect(content().string("-2"));
+                .andExpect(content().string("-8"));
     }
 
     @Test
     public void testMinusWithNegativeNumbers() throws Exception {
-        mockMvc.perform(get("/minus/5/-3"))
+        mockMvc.perform(get("/minus/5/-9"))
                 .andExpect(status().isOk())
-                .andExpect(content().string("8"));
+                .andExpect(content().string("14"));
     }
 
     @Test
     public void testPlusWithZero() throws Exception {
-        mockMvc.perform(get("/plus/0/0"))
+        mockMvc.perform(get("/plus/0/12"))
                 .andExpect(status().isOk())
-                .andExpect(content().string("0"));
+                .andExpect(content().string("12"));
     }
 
     @Test

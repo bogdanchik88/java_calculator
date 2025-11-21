@@ -1,8 +1,8 @@
 # Calculator REST API
 
-Простое REST API для выполнения математических операций, построенное на Spring Boot.
+REST API для выполнения математических операций, построенное на Spring Boot.
 
-Создано в рамках производственной практики на предприятии neoflex студентом группы 22290907/2091 ИСПО Бондаренко Георгием.
+Создано для производственной практики на предприятии neoflex студентом группы 22290907/2091 ИСПО Чеботаревым Богданом.
 
 ## Функциональность
 
@@ -16,8 +16,8 @@ GET /plus/{a}/{b}
 
 **Пример:**
 ```bash
-http://localhost:8080/plus/5/3
-Ответ: 8
+http://localhost:8080/plus/14/88
+Ответ: 102
 ```
 
 ### Вычитание
@@ -27,8 +27,8 @@ GET /minus/{a}/{b}
 **Пример:**
 
 ```bash
-http://localhost:8080/minus/10/4
-Ответ: 6
+http://localhost:8080/minus/88/14
+Ответ: 74
 ```
 
 ## 🛠 Технологии
@@ -57,8 +57,8 @@ JUnit 5
 После запуска приложения документация доступна по адресу:
 http://localhost:8080/swagger-ui.html
 
-![Plus](screenshots/swagger-1.png)
-![Minus](screenshots/swagger-2.png)
+![Plus](screenshots/swagger1.png)
+![Minus](screenshots/swagger2.png)
 
 ## 🧪 Тестирование
 ### Запуск тестов:
